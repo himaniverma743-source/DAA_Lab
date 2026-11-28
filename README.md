@@ -5,7 +5,7 @@ School of Engineering and Technology
 <img width="154" height="157" alt="Mody\_University\_logo" src="https://github.com/user-attachments/assets/11e32514-7869-4f2d-afc9-b45171b58488" />
 
 <br>
-PYTHON PROGRAMMING LAB
+DAA LAB
 LAB RECORD
 <br><br>
 Student Name: Himani
