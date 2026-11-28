@@ -871,3 +871,517 @@ print("Sum =", sum)
 ```
 Sample output
 <img width="184" height="62" alt="image" src="https://github.com/user-attachments/assets/68243c2a-286b-4c37-96c2-7663d4fba4a5" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 16:  Largest of Three Numbers
+
+Aim
+To write a Python program to Largest of Three Numbers
+Program
+
+```python
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+ 
+if a >= b and a >= c:
+    largest = a
+elif b >= a and b >= c:
+    largest = b
+else:
+    largest = c
+ 
+print("Largest number =", largest)
+```
+Sample output
+<img width="177" height="83" alt="image" src="https://github.com/user-attachments/assets/07e7eddb-07eb-43c0-a289-a45d52adedf1" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 17: Factorial of a Number
+
+Aim
+To write a Python program to Factorial of a Number
+Program
+
+```python
+
+n = int(input("Enter a number: "))
+ 
+if n < 0:
+    print("Factorial is not defined for negative numbers")
+else:
+    fact = 1
+    for i in range(1, n + 1):
+        fact = fact * i
+ 
+    print("Factorial =", fact)
+```
+Sample output
+<img width="141" height="50" alt="image" src="https://github.com/user-attachments/assets/4e783a62-5a62-4991-a8aa-405393a15033" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 18:  Prime Number Check
+
+Aim
+To write a Python program to Prime Number Check
+Program
+
+```python
+
+n = int(input("Enter a number: "))
+ 
+if n < 2:
+    print("Not a prime number")
+else:
+    is_prime = True
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            is_prime = False
+            break
+ 
+    if is_prime:
+        print("Prime number")
+    else:
+        print("Not a prime number")
+```
+Sample output
+<img width="144" height="57" alt="image" src="https://github.com/user-attachments/assets/60278d19-6a7a-4bfb-b339-4cb597b34f39" />
+
+
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 19:   Fibonacci Series
+
+Aim
+To write a Python program to  Fibonacci Series
+Program
+
+```python
+
+n = int(input("Enter number of terms: "))
+ 
+a = 0
+b = 1
+ 
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+```
+Sample output
+<img width="190" height="51" alt="image" src="https://github.com/user-attachments/assets/7ebe8c0e-9ae7-45e7-9b82-e23cd0621fb4" />
+
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 20:   Bubble Sort
+
+Aim
+To write a Python program to  Bubble Sort
+Program
+
+```python
+
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+ 
+n = len(arr)
+ 
+for i in range(n):
+    for j in range(0, n - i - 1):
+        if arr[j] > arr[j + 1]:
+            arr[j], arr[j + 1] = arr[j + 1], arr[j]
+ 
+print("Sorted list:", arr)
+```
+Sample output
+<img width="320" height="56" alt="image" src="https://github.com/user-attachments/assets/720a2c07-c246-4f91-ba66-7def9d826c22" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 21:  Selection Sort
+
+Aim
+To write a Python program to Selection Sort
+Program
+
+```python
+
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+ 
+n = len(arr)
+ 
+for i in range(n):
+    min_index = i
+    for j in range(i + 1, n):
+        if arr[j] < arr[min_index]:
+            min_index = j
+ 
+    arr[i], arr[min_index] = arr[min_index], arr[i]
+ 
+print("Sorted list:", arr)
+```
+Sample output
+<img width="254" height="29" alt="image" src="https://github.com/user-attachments/assets/7032365e-f0f5-4653-b655-2dad3cb6c414" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 22:  Insertion Sort
+
+Aim
+To write a Python program to Insertion Sort
+Program
+
+```python
+
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+ 
+for i in range(1, len(arr)):
+    key = arr[i]
+    j = i - 1
+ 
+    while j >= 0 and arr[j] > key:
+        arr[j + 1] = arr[j]
+        j = j - 1
+ 
+    arr[j + 1] = key
+ 
+print("Sorted list:", arr)
+```
+Sample output
+<img width="226" height="27" alt="image" src="https://github.com/user-attachments/assets/456913f9-d460-46de-a2e2-545e0cf1265c" />
+
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 23:   Merge Sort
+
+Aim
+To write a Python program to  Merge Sort
+Program
+
+```python
+
+def merge_sort(arr):
+    if len(arr) <= 1:
+        return arr
+ 
+    mid = len(arr) // 2
+    left = merge_sort(arr[:mid])
+    right = merge_sort(arr[mid:])
+ 
+    result = []
+    i = 0
+    j = 0
+ 
+    while i < len(left) and j < len(right):
+        if left[i] <= right[j]:
+            result.append(left[i])
+            i += 1
+        else:
+            result.append(right[j])
+            j += 1
+ 
+    result.extend(left[i:])
+    result.extend(right[j:])
+    return result
+ 
+ 
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+print("Sorted list:", merge_sort(arr))
+```
+Sample output
+<img width="235" height="28" alt="image" src="https://github.com/user-attachments/assets/38260f03-0845-406a-a9fe-ae0ab20fe98d" />
+
+
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 24:  Quick Sort
+
+Aim
+To write a Python program to Quick Sort
+Program
+
+```python
+
+def quick_sort(arr):
+    if len(arr) <= 1:
+        return arr
+ 
+    pivot = arr[len(arr) // 2]
+    left = [x for x in arr if x < pivot]
+    middle = [x for x in arr if x == pivot]
+    right = [x for x in arr if x > pivot]
+ 
+    return quick_sort(left) + middle + quick_sort(right)
+ 
+ 
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+print("Sorted list:", quick_sort(arr))
+```
+Sample output
+<img width="263" height="28" alt="image" src="https://github.com/user-attachments/assets/22db8477-ccd4-42af-9337-b8f059c8427c" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 25:   Linear Search
+
+Aim
+To write a Python program to  Linear Search
+Program
+
+```python
+
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+key = int(input("Enter element to search: "))
+ 
+found = False
+ 
+for i in range(len(arr)):
+    if arr[i] == key:
+        print("Element found at position", i + 1)
+        found = True
+        break
+ 
+if not found:
+    print("Element not found")
+```
+Sample output
+<img width="236" height="44" alt="image" src="https://github.com/user-attachments/assets/e11a869b-6743-41cb-913c-b2bbc746550e" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 26:   Binary Search
+
+Aim
+To write a Python program to  Binary Search
+Program
+
+```python
+
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
+arr.sort()
+key = int(input("Enter element to search: "))
+ 
+low = 0
+high = len(arr) - 1
+found = False
+ 
+while low <= high:
+    mid = (low + high) // 2
+ 
+    if arr[mid] == key:
+        print("Element found at position", mid + 1)
+        found = True
+        break
+    elif arr[mid] < key:
+        low = mid + 1
+    else:
+        high = mid - 1
+ 
+if not found:
+    print("Element not found")
+```
+Sample output
+<img width="232" height="37" alt="image" src="https://github.com/user-attachments/assets/e289e249-29ec-4347-bcbe-e272e6bec926" />
+
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 27:  Kruskal's Algorithm
+
+Aim
+To write a Python program to Kruskal's Algorithm
+
+Program
+
+```python
+
+class Graph:
+    def __init__(self, vertices):
+        self.vertices = vertices
+        self.edges = []
+ 
+    def add_edge(self, u, v, weight):
+        self.edges.append((weight, u, v))
+ 
+    def find(self, parent, vertex):
+        if parent[vertex] != vertex:
+            parent[vertex] = self.find(parent, parent[vertex])
+        return parent[vertex]
+ 
+    def union(self, parent, rank, u, v):
+        root_u = self.find(parent, u)
+        root_v = self.find(parent, v)
+ 
+        if root_u == root_v:
+            return False
+ 
+        if rank[root_u] < rank[root_v]:
+            parent[root_u] = root_v
+        elif rank[root_u] > rank[root_v]:
+            parent[root_v] = root_u
+        else:
+            parent[root_v] = root_u
+            rank[root_u] += 1
+        return True
+ 
+    def kruskal(self):
+        parent = {v: v for v in self.vertices}
+        rank = {v: 0 for v in self.vertices}
+        mst = []
+        total_cost = 0
+ 
+        self.edges.sort()
+ 
+        for weight, u, v in self.edges:
+            if self.union(parent, rank, u, v):
+                mst.append((u, v, weight))
+                total_cost += weight
+ 
+        return mst, total_cost
+ 
+ 
+g = Graph(["A", "B", "C", "D", "E"])
+g.add_edge("A", "B", 2)
+g.add_edge("A", "C", 3)
+g.add_edge("B", "C", 1)
+g.add_edge("B", "D", 4)
+g.add_edge("C", "D", 5)
+g.add_edge("C", "E", 6)
+g.add_edge("D", "E", 2)
+ 
+mst, cost = g.kruskal()
+ 
+print("KRUSKAL'S MST")
+for u, v, weight in mst:
+    print(u, "--", weight, "--", v)
+print("Total Cost =", cost)
+```
+Sample output
+<img width="85" height="75" alt="image" src="https://github.com/user-attachments/assets/6ee10c1f-1683-4c6d-9a84-6542961da268" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 28:   Prim's Algorithm
+
+Aim
+To write a Python program to  Prim's Algorithm
+Program
+
+```python
+class Graph:
+    def __init__(self):
+        self.nodes = {}
+ 
+    def add_edge(self, u, v, weight):
+        self.nodes.setdefault(u, [])
+        self.nodes.setdefault(v, [])
+        self.nodes[u].append((v, weight))
+        self.nodes[v].append((u, weight))
+ 
+    def prim(self, start):
+        visited = {start}
+        mst = []
+        total_cost = 0
+ 
+        while len(visited) < len(self.nodes):
+            min_weight = float("inf")
+            selected_edge = None
+ 
+            for node in visited:
+                for neighbor, weight in self.nodes[node]:
+                    if neighbor not in visited and weight < min_weight:
+                        min_weight = weight
+                        selected_edge = (node, neighbor, weight)
+ 
+            if selected_edge is None:
+                print("Graph is disconnected.")
+                return mst, total_cost
+ 
+            u, v, weight = selected_edge
+            mst.append((u, v, weight))
+            total_cost += weight
+            visited.add(v)
+ 
+        return mst, total_cost
+ 
+ 
+g = Graph()
+g.add_edge("A", "B", 2)
+g.add_edge("A", "C", 3)
+g.add_edge("B", "C", 1)
+g.add_edge("B", "D", 4)
+g.add_edge("C", "D", 5)
+g.add_edge("C", "E", 6)
+g.add_edge("D", "E", 2)
+ 
+mst, cost = g.prim("A")
+ 
+print("PRIM'S MST")
+for u, v, weight in mst:
+    print(u, "--", weight, "--", v)
+print("Total Cost =", cost)
+```
+Sample output
+<img width="80" height="81" alt="image" src="https://github.com/user-attachments/assets/dd10d8c4-b575-4c67-8c45-c1db30f5089c" />
+
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 29:  Fractional Knapsack Using Greedy Algorithm
+
+Aim
+To write a Python program to Fractional Knapsack Using Greedy Algorithm
+Program
+
+```python
+
+n = int(input("Enter number of items: "))
+ 
+items = []
+ 
+for i in range(n):
+    weight = float(input("Enter weight of item: "))
+    value = float(input("Enter value of item: "))
+    items.append((value / weight, weight, value))
+ 
+capacity = float(input("Enter knapsack capacity: "))
+ 
+# Sort items by value/weight ratio in descending order
+items.sort(reverse=True)
+ 
+total_value = 0
+ 
+for ratio, weight, value in items:
+    if capacity == 0:
+        break
+ 
+    if weight <= capacity:
+        total_value += value
+        capacity -= weight
+    else:
+        total_value += ratio * capacity
+        capacity = 0
+ 
+print("Maximum value =", total_value)
+```
+Sample output
+<img width="147" height="110" alt="image" src="https://github.com/user-attachments/assets/44f862fb-a948-4c4c-8f61-823a34b277f4" />
