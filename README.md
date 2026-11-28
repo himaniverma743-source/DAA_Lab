@@ -851,4 +851,23 @@ print(fib(5))
 Sample output
 <img width="118" height="93" alt="image" src="https://github.com/user-attachments/assets/4a280705-cc80-443f-a94b-13360bfb8a32" />
 
+Back to Index
+---
+<div style="page-break-after: always;"></div>
+Program 15:  Addition of Two Numbers
 
+Aim
+To write a Python program to input two numbers and display their sum.
+Program
+
+```python
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+ 
+sum = a + b
+ 
+print("Sum =", sum)
+```
+Sample output
+<img width="184" height="62" alt="image" src="https://github.com/user-attachments/assets/68243c2a-286b-4c37-96c2-7663d4fba4a5" />
