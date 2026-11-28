@@ -102,6 +102,81 @@ INDEX
     <td>Addition of Two Numbers</td>
     <td><a href="#program-15-Addition-of-Two-Numbers">Program 15</a></td>
   </tr>
+   <tr>
+    <td>16</td>
+    <td> Largest of Three Numbers</td>
+    <td><a href="#program-16- Largest-of-Three-Numbers">Program 16</a></td>
+  </tr>
+   <tr>
+    <td>17</td>
+    <td>Factorial of a Number</td>
+    <td><a href="#program-17-Factorial-of-a-Number">Program 17</a></td>
+  </tr>
+   <tr>
+    <td>18</td>
+    <td>Prime Number Check</td>
+    <td><a href="#program-18-Prime-Number-Check">Program 18</a></td>
+  </tr>
+   <tr>
+    <td>19</td>
+    <td>Fibonacci Series</td>
+    <td><a href="#program-19-Fibonacci-Series">Program 19</a></td>
+  </tr>
+   <tr>
+    <td>20</td>
+    <td>Bubble Sort</td>
+    <td><a href="#program-20-Bubble-Sort">Program 20</a></td>
+  </tr>
+   <tr>
+    <td>21</td>
+    <td> Selection Sort</td>
+    <td><a href="#program-21- Selection-Sort">Program 21</a></td>
+  </tr>
+   <tr>
+    <td>22</td>
+    <td> Insertion Sort</td>
+    <td><a href="#program-22-Insertion-Sort">Program 22</a></td>
+  </tr>
+   <tr>
+    <td>23</td>
+    <td>Merge Sort</td>
+    <td><a href="#program-23-Merge-Sort">Program 23</a></td>
+  </tr>
+   <tr>
+    <td>24</td>
+    <td>Quick Sort</td>
+    <td><a href="#program-24-Quick-Sort">Program 24</a></td>
+  </tr>
+   <tr>
+    <td>25</td>
+    <td>Linear Search</td>
+    <td><a href="#program-25-Linear-Search">Program 25</a></td>
+  </tr>
+   <tr>
+    <td>26</td>
+    <td>Binary Search</td>
+    <td><a href="#program-26-Binary-Search">Program 26</a></td>
+  </tr>
+   <tr>
+    <td>27</td>
+    <td>Kruskal's Algorithm</td>
+    <td><a href="#program-27-Kruskal's-Algorithm">Program 27</a></td>
+  </tr>
+   <tr>
+    <td>28</td>
+    <td>Addition of Two Numbers</td>
+    <td><a href="#program-28-Addition-of-Two-Numbers">Program 28</a></td>
+  </tr>
+   <tr>
+    <td>29</td>
+    <td>Prim's Algorithm</td>
+    <td><a href="#program-29-Prim's-Algorithm">Program 29</a></td>
+  </tr>
+   <tr>
+    <td>30</td>
+    <td>Fractional Knapsack Using Greedy Algorithm</td>
+    <td><a href="#program-30-Fractional-Knapsack-Using-Greedy-Algorithm">Program 30</a></td>
+  </tr>
 </table>
 
 ---
